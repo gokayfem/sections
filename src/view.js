@@ -211,9 +211,16 @@ document.onkeydown=e=>{
 };
 window.onresize=()=>changed(true);
 function fromHash(){
- const [object,cut]=location.hash.slice(1).split('/');
+ const [object,cut,pose]=location.hash.slice(1).split('/');
  const i=Number(object);
  tab('key');load(Number.isInteger(i)&&i>0&&i<=A.records.length?i-1:Math.min(6,A.records.length-1));
  if(['detail','macro'].includes(cut))preset(cut)
+ if(cut==='frame'&&pose&&pose.length<350){
+  const f=pose.split(',').map(Number),bounds=[360,90,360,14,180,90,1.48*S,2,2,1.45,.15,180,1.8,10];
+  if(f.length===14&&f.every((n,k)=>Number.isFinite(n)&&Math.abs(n)<=bounds[k])&&
+      f[3]>=.32&&f[10]>=0&&f[12]>.29&&(!f[13]||f[13]===A.macro[idx][13])){
+   m=f;sync();changed()
+  }
+ }
 }
 window.onhashchange=fromHash;fromHash();

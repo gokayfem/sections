@@ -1,0 +1,47 @@
+<!doctype html><html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sections · Film &amp; viewer</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}
+body{background:#101518;color:#eee9de;max-width:1740px;width:min(93%,175vh);margin:0 auto;font:15px/1.5 -apple-system,Arial,sans-serif}
+header,footer{display:flex;align-items:center;padding:20px 0;gap:16px;flex-wrap:wrap}
+b,small{letter-spacing:3px}span,p{color:#b7c4cc}
+small{font:12px monospace;color:#ffb881}
+video{display:block;width:100%;aspect-ratio:3840/1608;background:black;border:1px solid #39454d}
+#go{background:#ffb881;border-radius:5px;color:#130f0e;text-decoration:none;font-weight:600;padding:10px 18px;margin-left:auto}
+a{color:#ffb881}#go[aria-disabled=true]{opacity:.5;pointer-events:none}
+header a{margin-left:auto}select{background:#202a30;color:#eee9de;border:1px solid #45545c;padding:7px 10px;font:inherit}
+p{max-width:800px;margin-top:0}#warning{color:#ffb881}
+@media(max-width:630px){footer{gap:9px}select{max-width:100%}#go{width:100%;text-align:center}header span{display:none}}
+</style>
+<header><b>SECTIONS</b><span>Film &amp; viewer</span><a href="Sections.html" target="_blank" rel="noopener">Open atlas ↗</a></header>
+<video id="film" src="Sections-Cinema.mp4" poster="data:image/jpeg;base64,@@POSTER@@" controls playsinline preload="metadata"></video>
+<footer><label>Shot &nbsp;<select id="cue"></select></label><small id="marker"></small><a id="go" rel="noopener" target="_blank">Explore this cut ↗</a></footer>
+<p id="warning" hidden>Keep Film.html, Sections-Cinema.mp4 and Sections.html in the same folder. Use a browser with H.264 playback and WebGL 2.</p>
+<p>Explore this cut pauses the film and opens the model in a new tab. The plane and camera angles follow the current frame. Wide shots are centred for exploration. Switch to Studio for progressive lighting.</p>
+<script>
+const [cues,frames]=@@CUES@@;
+const $=x=>document.getElementById(x),movie=$('film'),menu=$('cue'),go=$('go');
+for(let [i,[first,title]] of cues.entries()){
+ const seconds=Math.floor(first/24);
+ menu.add(new Option(Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0')+'   /   '+title,i));
+}
+function update(t){
+ const index=Math.max(0,Math.min(frames.length-1,Math.floor(t*24+.0002)));
+ const [j,object,pose]=frames[index];
+ if(menu.value!==String(j))menu.value=j;
+ $('marker').textContent='FRAME '+String(index+1).padStart(4,'0');
+ if(!pose){go.removeAttribute('href');go.setAttribute('aria-disabled','true');return}
+ go.removeAttribute('aria-disabled');go.href='Sections.html#'+object+'/frame/'+pose.join(',');
+}
+menu.onchange=()=>{const t=(cues[+menu.value][0]+.1)/24;movie.currentTime=t;update(t)};
+movie.onseeked=()=>update(movie.currentTime);
+movie.onerror=()=>{$('warning').hidden=false};
+if(movie.error)movie.onerror();
+go.onclick=()=>movie.pause();
+if(movie.requestVideoFrameCallback){
+ const paint=(_,frame)=>{update(frame.mediaTime);movie.requestVideoFrameCallback(paint)};
+ movie.requestVideoFrameCallback(paint);
+}else movie.ontimeupdate=()=>update(movie.currentTime);
+update(0);
+</script></html>

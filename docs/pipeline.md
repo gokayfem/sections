@@ -18,6 +18,10 @@ For plane normal **n** of unit length and signed offset **b**, the retained half
 
 **Example.** The filter folds a radial profile into 48 pleats. On a transverse cut there are two paper crossings per pleat at the test radius. Its perforated support and springs are separate solids. The wide shot moves an oblique plane through the can. The close-up changes the section angle to show the bypass spring inside the tube.
 
+![Filter exterior, transverse cut and the material map at the same depth](sections.jpg)
+
+The central tube is continuous at Y = +7 mm. The holes visible in the middle view lie farther down the tube. [Rebuild this figure](../src/field_figure.py) with the same shaders used by the viewer.
+
 ## Render the viewer
 
 `build.py` embeds object shaders, shared helpers, thumbnails, camera poses and anatomy records into one HTML page. WebGL 2 compiles the selected model with the requested lighting program. A seeded integer hash produces the same repeatable noise volume in JavaScript and Python. No image synthesis is used for the film frames.
@@ -81,6 +85,17 @@ python tests/film_check.py Sections-Cinema.mov Sections-Cinema.mp4 Inner-Works.f
 ```
 
 The `--only` option uses zero-based shot indices and produces a silent test. Start with a small preview. The final command decodes both files and reports checksums. Image and encoder bytes may vary with GPU, software version and fonts.
+
+## Open a film frame in 3D
+
+[The player builder](../src/player.py) evaluates the same pose function at each shutter centre and embeds a table in [Film.html](../Film.html). The player uses the presentation timestamp of each decoded video frame when the browser supports it. The fallback uses playback time. A link passes a bounded set of numeric values to the viewer in a URL fragment. No server or cross-window messaging is involved.
+
+The viewer restores the plane normal, millimetre offset, retained part, camera angles and zoom. It recentres the opening and wide shots to remove the space reserved for type. Macro shots retain their pan. The film and WebGL viewer use different lighting and defocus algorithms. The transfer matches the section and angle, with framing dependent on window size. Credits have no associated cut.
+
+```sh
+python src/player.py
+python tests/player_check.py Film.html
+```
 
 ## Verification
 

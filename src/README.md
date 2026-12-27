@@ -1,6 +1,8 @@
 # Sections
 
-Open Sections.html directly in a desktop browser with WebGL 2 and hardware acceleration. All shaders, object data and thumbnails are in that file. Only the links under Evidence use the network. Chrome on an M4 Mac was tested. The original assets are editable programs in 0.glsl through 9.glsl. No API keys, photograph inputs, server, CDN or model weights are required.
+Open the root Sections.html directly in a desktop browser with WebGL 2 and hardware acceleration. All shaders, object data and thumbnails are in that file. Only the links under Evidence use the network. Chrome on an M4 Mac was tested. The original assets are editable programs in 0.glsl through 9.glsl. No API keys, photograph inputs, server, CDN or model weights are required.
+
+For the newer 80-second film with the ElevenLabs score, see [the film guide](../docs/pipeline.md#render-the-cinema-film). The native film.py and assemble.py commands below rebuild the earlier 140-second tutorial.
 
 ## Explore
 

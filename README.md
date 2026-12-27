@@ -6,6 +6,10 @@ Cut through ten objects from any direction. Pick a part to learn its function, o
 
 [![Sections film title over an open bearing](docs/title.jpg)](https://github.com/gokayfem/sections/releases/tag/v1.0.0)
 
+## Pause the film and explore the cut
+
+[Download the offline film player](https://github.com/gokayfem/sections/releases/download/v1.0.0/Film-Player.zip) and open Film.html. Pause at any object and choose **Explore this cut**. The viewer opens at that frame’s cutting plane and camera angle. Wide shots are re-centred. The player needs Sections-Cinema.mp4 and Sections.html next to it. The ZIP contains all three files.
+
 ## Try a cut
 
 Download the single HTML file or clone this repo and open [Sections.html](Sections.html) from disk in a browser with WebGL 2. No server, package install, keys or account are needed.
