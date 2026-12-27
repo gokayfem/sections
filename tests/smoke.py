@@ -22,6 +22,10 @@ with tempfile.TemporaryDirectory() as temp:
  subprocess.run([sys.executable,str(d/'build.py')],check=True)
  assert (d/'Sections.html').read_text()==(root/'Sections.html').read_text(), 'Rebuild and copy src/Sections.html to root'
  check(d,10)
+ (d.parent/'docs').mkdir()
+ shutil.copyfile(root/'docs'/'title.jpg',d.parent/'docs'/'title.jpg')
+ subprocess.run([sys.executable,str(d/'player.py')],check=True)
+ assert (d.parent/'Film.html').read_text()==(root/'Film.html').read_text(), 'Rebuild with src/player.py'
  subprocess.run([sys.executable,str(d/'starter.py')],check=True)
  check(d,11)
 ids=set()

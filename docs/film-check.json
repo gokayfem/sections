@@ -1,0 +1,436 @@
+{
+  "music_pcm_sha256": "6525bd0e56eaedcff9fd9222948ba1d7bb28ff529b72d3a795a2acc68ae032f6",
+  "score_matches_master": true,
+  "master": {
+    "file": "Sections-Cinema.mov",
+    "sha256": "3cf2258851375a9519954e90685d4abc804e1883174af1596855e5cbce5cdb3f",
+    "bytes": 347333354,
+    "frames": 1920,
+    "fps": 24,
+    "width": 3840,
+    "height": 1608,
+    "pixels": "yuv420p10le",
+    "video": "hevc",
+    "audio": "alac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -15.2,
+    "true_peak_dbtp": -1.0,
+    "shot_checks": [
+      {
+        "model": 0,
+        "kind": "intro",
+        "start": 0,
+        "frames": 120,
+        "min_contrast": 13.15,
+        "mean_change": 1.74,
+        "peak_change": 2.74
+      },
+      {
+        "model": 0,
+        "kind": "wide",
+        "start": 120,
+        "frames": 120,
+        "min_contrast": 43.19,
+        "mean_change": 1.06,
+        "peak_change": 1.77
+      },
+      {
+        "model": 0,
+        "kind": "close",
+        "start": 240,
+        "frames": 60,
+        "min_contrast": 53.45,
+        "mean_change": 7.29,
+        "peak_change": 9.9
+      },
+      {
+        "model": 1,
+        "kind": "wide",
+        "start": 300,
+        "frames": 105,
+        "min_contrast": 50.18,
+        "mean_change": 1.27,
+        "peak_change": 2.53
+      },
+      {
+        "model": 1,
+        "kind": "close",
+        "start": 405,
+        "frames": 75,
+        "min_contrast": 50.48,
+        "mean_change": 5.8,
+        "peak_change": 6.18
+      },
+      {
+        "model": 2,
+        "kind": "wide",
+        "start": 480,
+        "frames": 90,
+        "min_contrast": 38.8,
+        "mean_change": 1.47,
+        "peak_change": 2.45
+      },
+      {
+        "model": 2,
+        "kind": "close",
+        "start": 570,
+        "frames": 60,
+        "min_contrast": 49.03,
+        "mean_change": 2.05,
+        "peak_change": 2.32
+      },
+      {
+        "model": 5,
+        "kind": "wide",
+        "start": 630,
+        "frames": 90,
+        "min_contrast": 41.02,
+        "mean_change": 1.1,
+        "peak_change": 2.57
+      },
+      {
+        "model": 5,
+        "kind": "close",
+        "start": 720,
+        "frames": 60,
+        "min_contrast": 42.09,
+        "mean_change": 6.2,
+        "peak_change": 6.96
+      },
+      {
+        "model": 9,
+        "kind": "wide",
+        "start": 780,
+        "frames": 75,
+        "min_contrast": 17.23,
+        "mean_change": 0.85,
+        "peak_change": 1.3
+      },
+      {
+        "model": 9,
+        "kind": "close",
+        "start": 855,
+        "frames": 45,
+        "min_contrast": 20.13,
+        "mean_change": 7.3,
+        "peak_change": 8.81
+      },
+      {
+        "model": 7,
+        "kind": "wide",
+        "start": 900,
+        "frames": 105,
+        "min_contrast": 27.84,
+        "mean_change": 0.91,
+        "peak_change": 1.91
+      },
+      {
+        "model": 7,
+        "kind": "close",
+        "start": 1005,
+        "frames": 75,
+        "min_contrast": 62.87,
+        "mean_change": 4.59,
+        "peak_change": 4.87
+      },
+      {
+        "model": 3,
+        "kind": "wide",
+        "start": 1080,
+        "frames": 75,
+        "min_contrast": 40.48,
+        "mean_change": 0.47,
+        "peak_change": 1.02
+      },
+      {
+        "model": 3,
+        "kind": "close",
+        "start": 1155,
+        "frames": 45,
+        "min_contrast": 70.98,
+        "mean_change": 2.77,
+        "peak_change": 3.22
+      },
+      {
+        "model": 4,
+        "kind": "wide",
+        "start": 1200,
+        "frames": 120,
+        "min_contrast": 51.76,
+        "mean_change": 0.97,
+        "peak_change": 2.02
+      },
+      {
+        "model": 4,
+        "kind": "close",
+        "start": 1320,
+        "frames": 60,
+        "min_contrast": 36.53,
+        "mean_change": 12.66,
+        "peak_change": 13.84
+      },
+      {
+        "model": 8,
+        "kind": "wide",
+        "start": 1380,
+        "frames": 105,
+        "min_contrast": 25.71,
+        "mean_change": 0.55,
+        "peak_change": 0.94
+      },
+      {
+        "model": 8,
+        "kind": "close",
+        "start": 1485,
+        "frames": 75,
+        "min_contrast": 42.26,
+        "mean_change": 2.49,
+        "peak_change": 2.61
+      },
+      {
+        "model": 6,
+        "kind": "wide",
+        "start": 1560,
+        "frames": 120,
+        "min_contrast": 17.68,
+        "mean_change": 1.09,
+        "peak_change": 2.52
+      },
+      {
+        "model": 6,
+        "kind": "close",
+        "start": 1680,
+        "frames": 120,
+        "min_contrast": 46.97,
+        "mean_change": 3.09,
+        "peak_change": 3.59
+      },
+      {
+        "model": 6,
+        "kind": "end",
+        "start": 1800,
+        "frames": 120,
+        "min_contrast": 0.0,
+        "mean_change": 0.02,
+        "peak_change": 0.1
+      }
+    ]
+  },
+  "compact": {
+    "file": "Sections-Cinema.mp4",
+    "sha256": "271f677c151da58fc0259d3cdaae4eb02c09f55f8fe2c0ebac67fd9e7f4ab25f",
+    "bytes": 48921607,
+    "frames": 1920,
+    "fps": 24,
+    "width": 1920,
+    "height": 804,
+    "pixels": "yuv420p",
+    "video": "h264",
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -15.2,
+    "true_peak_dbtp": -1.0,
+    "shot_checks": [
+      {
+        "model": 0,
+        "kind": "intro",
+        "start": 0,
+        "frames": 120,
+        "min_contrast": 13.16,
+        "mean_change": 1.76,
+        "peak_change": 2.79
+      },
+      {
+        "model": 0,
+        "kind": "wide",
+        "start": 120,
+        "frames": 120,
+        "min_contrast": 43.2,
+        "mean_change": 1.07,
+        "peak_change": 1.77
+      },
+      {
+        "model": 0,
+        "kind": "close",
+        "start": 240,
+        "frames": 60,
+        "min_contrast": 53.48,
+        "mean_change": 7.29,
+        "peak_change": 9.87
+      },
+      {
+        "model": 1,
+        "kind": "wide",
+        "start": 300,
+        "frames": 105,
+        "min_contrast": 50.22,
+        "mean_change": 1.29,
+        "peak_change": 2.56
+      },
+      {
+        "model": 1,
+        "kind": "close",
+        "start": 405,
+        "frames": 75,
+        "min_contrast": 50.49,
+        "mean_change": 5.8,
+        "peak_change": 6.16
+      },
+      {
+        "model": 2,
+        "kind": "wide",
+        "start": 480,
+        "frames": 90,
+        "min_contrast": 38.75,
+        "mean_change": 1.48,
+        "peak_change": 2.44
+      },
+      {
+        "model": 2,
+        "kind": "close",
+        "start": 570,
+        "frames": 60,
+        "min_contrast": 49.03,
+        "mean_change": 2.07,
+        "peak_change": 2.35
+      },
+      {
+        "model": 5,
+        "kind": "wide",
+        "start": 630,
+        "frames": 90,
+        "min_contrast": 41.1,
+        "mean_change": 1.12,
+        "peak_change": 2.59
+      },
+      {
+        "model": 5,
+        "kind": "close",
+        "start": 720,
+        "frames": 60,
+        "min_contrast": 42.09,
+        "mean_change": 6.18,
+        "peak_change": 6.94
+      },
+      {
+        "model": 9,
+        "kind": "wide",
+        "start": 780,
+        "frames": 75,
+        "min_contrast": 17.24,
+        "mean_change": 0.86,
+        "peak_change": 1.3
+      },
+      {
+        "model": 9,
+        "kind": "close",
+        "start": 855,
+        "frames": 45,
+        "min_contrast": 20.12,
+        "mean_change": 7.3,
+        "peak_change": 8.75
+      },
+      {
+        "model": 7,
+        "kind": "wide",
+        "start": 900,
+        "frames": 105,
+        "min_contrast": 27.89,
+        "mean_change": 0.93,
+        "peak_change": 1.87
+      },
+      {
+        "model": 7,
+        "kind": "close",
+        "start": 1005,
+        "frames": 75,
+        "min_contrast": 62.87,
+        "mean_change": 4.59,
+        "peak_change": 4.87
+      },
+      {
+        "model": 3,
+        "kind": "wide",
+        "start": 1080,
+        "frames": 75,
+        "min_contrast": 40.49,
+        "mean_change": 0.48,
+        "peak_change": 1.02
+      },
+      {
+        "model": 3,
+        "kind": "close",
+        "start": 1155,
+        "frames": 45,
+        "min_contrast": 70.99,
+        "mean_change": 2.79,
+        "peak_change": 3.25
+      },
+      {
+        "model": 4,
+        "kind": "wide",
+        "start": 1200,
+        "frames": 120,
+        "min_contrast": 51.77,
+        "mean_change": 0.99,
+        "peak_change": 2.02
+      },
+      {
+        "model": 4,
+        "kind": "close",
+        "start": 1320,
+        "frames": 60,
+        "min_contrast": 36.49,
+        "mean_change": 12.62,
+        "peak_change": 13.79
+      },
+      {
+        "model": 8,
+        "kind": "wide",
+        "start": 1380,
+        "frames": 105,
+        "min_contrast": 25.72,
+        "mean_change": 0.57,
+        "peak_change": 0.98
+      },
+      {
+        "model": 8,
+        "kind": "close",
+        "start": 1485,
+        "frames": 75,
+        "min_contrast": 42.27,
+        "mean_change": 2.51,
+        "peak_change": 2.65
+      },
+      {
+        "model": 6,
+        "kind": "wide",
+        "start": 1560,
+        "frames": 120,
+        "min_contrast": 17.67,
+        "mean_change": 1.1,
+        "peak_change": 2.52
+      },
+      {
+        "model": 6,
+        "kind": "close",
+        "start": 1680,
+        "frames": 120,
+        "min_contrast": 47.02,
+        "mean_change": 3.1,
+        "peak_change": 3.6
+      },
+      {
+        "model": 6,
+        "kind": "end",
+        "start": 1800,
+        "frames": 120,
+        "min_contrast": 0.0,
+        "mean_change": 0.02,
+        "peak_change": 0.1
+      }
+    ]
+  }
+}

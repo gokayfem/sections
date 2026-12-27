@@ -70,6 +70,8 @@ This renderer is separate from the viewer's Studio integrator. It trades stochas
 4. [The packing shader](../src/cinema/pack.glsl) converts RGB to video-range BT.709 YUV with half-resolution chroma and dithering. P010 words stream directly to FFmpeg. VideoToolbox encodes HEVC Main 10 at a target of 38 Mbps. FFmpeg muxes the score as ALAC. The 10-bit container does not imply HDR.
 5. [deliver.py](../src/deliver.py) makes a 1920 × 804 H.264 MP4 using a Lanczos reduction, CRF 16 with a rate cap, stereo AAC targeted at 320 kbps and fast-start metadata.
 
+![Amethyst tips seen through the cinema lens](quartz.jpg)
+
 The released master uses macOS system fonts and the Apple VideoToolbox HEVC encoder. Install Python 3.12, FFmpeg with VideoToolbox and libx264, and Chrome for the browser test. Run from the repository root with the released Inner-Works.flac in the current directory.
 
 ```sh
@@ -90,7 +92,7 @@ The `--only` option uses zero-based shot indices and produces a silent test. Sta
 
 [The player builder](../src/player.py) evaluates the same pose function at each shutter centre and embeds a table in [Film.html](../Film.html). The player uses the presentation timestamp of each decoded video frame when the browser supports it. The fallback uses playback time. A link passes a bounded set of numeric values to the viewer in a URL fragment. No server or cross-window messaging is involved.
 
-The viewer restores the plane normal, millimetre offset, retained part, camera angles and zoom. It recentres the opening and wide shots to remove the space reserved for type. Macro shots retain their pan. The film and WebGL viewer use different lighting and defocus algorithms. The transfer matches the section and angle, with framing dependent on window size. Credits have no associated cut.
+The Chrome player test seeks to all 22 shots and checks 1,800 pose addresses. The viewer restores the plane normal, millimetre offset, retained part, camera angles and zoom. It recentres the opening and wide shots to remove the space reserved for type. Macro shots retain their pan. The film and WebGL viewer use different lighting and defocus algorithms. The transfer matches the section and angle, with framing dependent on window size. Credits have no associated cut.
 
 ```sh
 python src/player.py

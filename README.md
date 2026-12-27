@@ -2,7 +2,7 @@
 
 Cut through ten objects from any direction. Pick a part to learn its function, or switch to a flat material map to see the limits of a cavity. The same three-dimensional models drive the offline viewer and the film.
 
-[**Watch Sections**](https://github.com/gokayfem/sections/releases/download/v1.0.0/Sections-Cinema.mp4) · [**Get the offline viewer**](https://github.com/gokayfem/sections/releases/download/v1.0.0/Sections.html) · [**Film, score & gallery downloads**](https://github.com/gokayfem/sections/releases/tag/v1.0.0)
+[**Watch Sections on fal**](https://v3b.fal.media/files/b/0ab82324/Dphn3vqd8wrLVrWUTBCnW_Sections-Cinema.mp4) · [**Get the offline viewer**](https://github.com/gokayfem/sections/releases/download/v1.0.0/Sections.html) · [**Film, score & gallery downloads**](https://github.com/gokayfem/sections/releases/tag/v1.0.0)
 
 [![Sections film title over an open bearing](docs/title.jpg)](https://github.com/gokayfem/sections/releases/tag/v1.0.0)
 
