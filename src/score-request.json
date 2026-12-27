@@ -1,0 +1,10 @@
+{
+  "index": 0,
+  "endpoint_id": "elevenlabs/music/v2.5",
+  "input": {
+    "output_format": "pcm_48000",
+    "force_instrumental": true,
+    "music_length_ms": 80000,
+    "prompt": "Original instrumental film cue, 'Inner Works'. Elegant, intensely tactile chamber electronica. 96 BPM, 4/4. The feeling of seeing an intricate hidden world open up for the first time. A tuneful, memorable rising four-note motif in close miked felt piano and struck glass, answered by a low bowed cello. Begin immediately, quietly curious. Within 8 seconds lock into a steady understated pulse: woody syncopated mallet ticks, a rounded analogue bass ostinato and very soft, deep kick. Let the motif evolve over shifting minor ninth and luminous major seventh chords. Around 35 seconds open out into wide, lyrical chamber strings above the intricate interlocking pulses. A gorgeous harmonic lift around 58 seconds with the opening motif ringing out an octave higher. At 72 seconds the beat drops away, one final resolved chord, let its room tail decay to silence by the end. Spacious high fidelity stereo recording, defined low end, crisp delicate transients, intentional dynamics. Sophisticated and emotionally warm. No voice, no choir, no trailer hits, no cymbal crashes, no stock corporate claps."
+  }
+}
