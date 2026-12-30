@@ -43,3 +43,25 @@ This needs only Python 3. It rebuilds in a temporary directory, checks the bundl
 ## Scope and reuse
 
 The objects are documented reconstructions. Surface finish, microscopic structure and some internal dimensions are artistic or engineering estimates. The point samples cannot certify a part for manufacture. Source and original procedural work use [MIT-0](LICENSE). External references and the ElevenLabs recording are outside that grant. See [music and rights](docs/pipeline.md#music-and-rights).
+
+## Citation
+
+If you use this repository in your work, please cite it using the BibTeX below or the [citation metadata](CITATION.cff). Please also cite any third-party work you use.
+
+Repository maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2026sections,
+  author       = {Gökay Aydoğan},
+  title        = {{Sections}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/gokayfem/sections}},
+  note         = {GitHub repository, fal.ai},
+  url          = {https://github.com/gokayfem/sections}
+}
+```
+
+</details>
